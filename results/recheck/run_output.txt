@@ -1,0 +1,71 @@
+{
+ "n_rows_tsv": 3304,
+ "npz_shapes": {
+  "S": [
+   200,
+   3304
+  ],
+  "V": [
+   200,
+   3304
+  ],
+  "true_S": [
+   3304
+  ],
+  "true_V": [
+   3304
+  ]
+ },
+ "maxabs_true_S_npz_vs_tsv": 4.9829101511633667e-08,
+ "maxabs_true_V_npz_vs_tsv": 4.967498790087177e-08,
+ "nan_tsv_true": 0,
+ "nan_npz": {
+  "S": 0,
+  "V": 0,
+  "true_S": 0,
+  "true_V": 0
+ },
+ "types_missing_from_types_tsv": [],
+ "types_in_types_tsv_not_in_pairs": [],
+ "self_pairs": 0,
+ "duplicate_pairs": 0,
+ "wclass_all": {
+  "N": 2124,
+  "V": 844,
+  "S": 245,
+  "D": 91
+ },
+ "confirmatory_values": {
+  "True": 2542,
+  "False": 762
+ },
+ "n_groups": 70,
+ "n_types": 74,
+ "split_counts": {
+  "test": 38,
+  "dev": 36
+ },
+ "shuffles_identical_to_true_S": 0,
+ "distinct_shuffle_rows_S": 200,
+ "maxabs_shuffle_mean_S_npz_vs_tsv": 4.9835205073733846e-08,
+ "shuffles_identical_to_true_V": 0,
+ "distinct_shuffle_rows_V": 200,
+ "maxabs_shuffle_mean_V_npz_vs_tsv": 4.9891662579071294e-08
+}
+
+== confirmatory: n_pairs=2542 counts={'N': 1655, 'V': 640, 'S': 172, 'D': 75}
+  S: npos=172 nneg=1655 A=0.975950 ref=0.968943 gain=0.007008 RG=0.225638 p=0.004975 (#ge=0) within0.002=0 max=0.970755 min=0.964639 sd=0.000610
+  V: npos=640 nneg=1655 A=0.822990 ref=0.820193 gain=0.002797 RG=0.015554 p=0.004975 (#ge=0) within0.002=25 max=0.822779 min=0.809398 sd=0.001046
+  D=0.210084
+
+== confirmatory_both_test: n_pairs=878 counts={'N': 581, 'V': 217, 'S': 54, 'D': 26}
+  S: npos=54 nneg=581 A=0.983171 ref=0.981093 gain=0.002078 RG=0.109897 p=0.014925 (#ge=2) within0.002=91 max=0.983553 min=0.976828 sd=0.000637
+  V: npos=217 nneg=581 A=0.812464 ref=0.808914 gain=0.003550 RG=0.018578 p=0.009950 (#ge=1) within0.002=14 max=0.812726 min=0.799107 sd=0.001207
+  D=0.091319
+
+== bootstrap 95% CI (confirmatory)
+  gain_S: [0.001881, 0.015084] finite=2000 mean=0.006966
+  RG_S: [0.100318, 0.329122] finite=2000 mean=0.220799
+  gain_V: [0.000897, 0.004737] finite=2000 mean=0.002735
+  RG_V: [0.004952, 0.026186] finite=2000 mean=0.015292
+  D: [0.085470, 0.313659] finite=2000 mean=0.205507

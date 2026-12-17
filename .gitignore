@@ -1,0 +1,8 @@
+# Third-party inputs, fetched by code/tools/fetch_inputs.py (listed in data/raw/MANIFEST.json)
+data/raw/*/
+# Environments and caches
+.venv/
+__pycache__/
+*.pyc
+# Output of results/recheck/recheck.py when it is run from the top of the repository
+/recheck_results.json

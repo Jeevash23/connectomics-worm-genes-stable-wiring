@@ -1,0 +1,8 @@
+# The full environment of the study's laptop runs (development, simulations, reproduction), Python 3.11.17, from pip freeze.
+# The test itself ran with Python 3.9.6 and the three packages of requirements.txt, which is pinned by the freeze record.
+numpy==1.26.4
+pandas==2.2.3
+python-dateutil==4.0.0
+pytz==2026.6
+scipy==1.13.1
+tzdata==2026.6

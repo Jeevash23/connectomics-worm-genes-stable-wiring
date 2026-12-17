@@ -1,0 +1,167 @@
+{
+  "checks": {
+    "n_rows_tsv": 3304,
+    "npz_shapes": {
+      "S": [
+        200,
+        3304
+      ],
+      "V": [
+        200,
+        3304
+      ],
+      "true_S": [
+        3304
+      ],
+      "true_V": [
+        3304
+      ]
+    },
+    "maxabs_true_S_npz_vs_tsv": 4.9829101511633667e-08,
+    "maxabs_true_V_npz_vs_tsv": 4.967498790087177e-08,
+    "nan_tsv_true": 0,
+    "nan_npz": {
+      "S": 0,
+      "V": 0,
+      "true_S": 0,
+      "true_V": 0
+    },
+    "types_missing_from_types_tsv": [],
+    "types_in_types_tsv_not_in_pairs": [],
+    "self_pairs": 0,
+    "duplicate_pairs": 0,
+    "wclass_all": {
+      "N": 2124,
+      "V": 844,
+      "S": 245,
+      "D": 91
+    },
+    "confirmatory_values": {
+      "True": 2542,
+      "False": 762
+    },
+    "n_groups": 70,
+    "n_types": 74,
+    "split_counts": {
+      "test": 38,
+      "dev": 36
+    },
+    "shuffles_identical_to_true_S": 0,
+    "distinct_shuffle_rows_S": 200,
+    "maxabs_shuffle_mean_S_npz_vs_tsv": 4.9835205073733846e-08,
+    "shuffles_identical_to_true_V": 0,
+    "distinct_shuffle_rows_V": 200,
+    "maxabs_shuffle_mean_V_npz_vs_tsv": 4.9891662579071294e-08
+  },
+  "seed": 918273645,
+  "K": 200,
+  "n_boot": 2000,
+  "confirmatory": {
+    "n_pairs": 2542,
+    "wclass_counts": {
+      "N": 1655,
+      "V": 640,
+      "S": 172,
+      "D": 75
+    },
+    "S": {
+      "n_pos": 172,
+      "n_neg": 1655,
+      "A_true": 0.9759502564462867,
+      "reference": 0.9689425103632403,
+      "gain": 0.00700774608304644,
+      "RG": 0.2256378788178701,
+      "p_perm": 0.004975124378109453,
+      "n_shuffles_ge_true": 0,
+      "n_shuffles_within_0.002": 0,
+      "max_shuffle_auc": 0.9707545844164969,
+      "min_shuffle_auc": 0.9646385161244994,
+      "sd_shuffle_auc": 0.0006098913183810827
+    },
+    "V": {
+      "n_pos": 640,
+      "n_neg": 1655,
+      "A_true": 0.8229899924471299,
+      "reference": 0.8201932779456194,
+      "gain": 0.0027967145015105332,
+      "RG": 0.015554004152662861,
+      "p_perm": 0.004975124378109453,
+      "n_shuffles_ge_true": 0,
+      "n_shuffles_within_0.002": 25,
+      "max_shuffle_auc": 0.8227785120845922,
+      "min_shuffle_auc": 0.8093976586102719,
+      "sd_shuffle_auc": 0.0010464664157477167
+    },
+    "D": 0.21008387466520723
+  },
+  "confirmatory_both_test": {
+    "n_pairs": 878,
+    "wclass_counts": {
+      "N": 581,
+      "V": 217,
+      "S": 54,
+      "D": 26
+    },
+    "S": {
+      "n_pos": 54,
+      "n_neg": 581,
+      "A_true": 0.9831707783515012,
+      "reference": 0.981092943201377,
+      "gain": 0.0020778351501242742,
+      "RG": 0.1098973347494042,
+      "p_perm": 0.014925373134328358,
+      "n_shuffles_ge_true": 2,
+      "n_shuffles_within_0.002": 91,
+      "max_shuffle_auc": 0.9835532606616944,
+      "min_shuffle_auc": 0.9768279467074648,
+      "sd_shuffle_auc": 0.0006371291866780536
+    },
+    "V": {
+      "n_pos": 217,
+      "n_neg": 581,
+      "A_true": 0.8124638117975523,
+      "reference": 0.8089137392228558,
+      "gain": 0.003550072574696528,
+      "RG": 0.01857837690820078,
+      "p_perm": 0.009950248756218905,
+      "n_shuffles_ge_true": 1,
+      "n_shuffles_within_0.002": 14,
+      "max_shuffle_auc": 0.8127255566042974,
+      "min_shuffle_auc": 0.7991068949927426,
+      "sd_shuffle_auc": 0.0012073161202392456
+    },
+    "D": 0.09131895784120342
+  },
+  "bootstrap_ci_confirmatory": {
+    "gain_S": {
+      "lo": 0.0018805326514784782,
+      "hi": 0.015084469626082363,
+      "n_finite": 2000,
+      "boot_mean": 0.006966363669327336
+    },
+    "RG_S": {
+      "lo": 0.1003176444398104,
+      "hi": 0.329121733322484,
+      "n_finite": 2000,
+      "boot_mean": 0.22079858788108783
+    },
+    "gain_V": {
+      "lo": 0.0008966003043084702,
+      "hi": 0.004736754492288499,
+      "n_finite": 2000,
+      "boot_mean": 0.002734906300674202
+    },
+    "RG_V": {
+      "lo": 0.004951549865895855,
+      "hi": 0.026185988023459596,
+      "n_finite": 2000,
+      "boot_mean": 0.015291776941340965
+    },
+    "D": {
+      "lo": 0.0854702891655433,
+      "hi": 0.3136593216176302,
+      "n_finite": 2000,
+      "boot_mean": 0.20550681093974685
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+ "G1": {
+  "cells_unique": true,
+  "min_cells": 1,
+  "n_types": 74,
+  "n_unmapped_cells": 54,
+  "pass": true,
+  "siblings_together": true,
+  "split_counts": {
+   "dev": {
+    "inter": 12,
+    "modulatory": 6,
+    "motor": 5,
+    "sensory": 13
+   },
+   "test": {
+    "inter": 12,
+    "modulatory": 7,
+    "motor": 6,
+    "sensory": 13
+   }
+  }
+ },
+ "G2": {
+  "pass": true,
+  "totals": {
+   "D": 298,
+   "P": 554,
+   "S": 829,
+   "V": 1995
+  }
+ },
+ "G2b": {
+  "classified_dev_pairs": 293,
+  "classified_dev_pairs_with_a_synapse": 293,
+  "dataset_names_ok": true,
+  "dev_rows_per_dataset": {
+   "Dataset1": 355,
+   "Dataset2": 509,
+   "Dataset3": 599,
+   "Dataset4": 841,
+   "Dataset5": 1093,
+   "Dataset6": 1180,
+   "Dataset7": 1745,
+   "Dataset8": 1951
+  },
+  "n_dev_rows": 8273,
+  "pass": true,
+  "stable_dev_pairs": 73,
+  "stable_dev_pairs_in_at_least_7_datasets": 69,
+  "unclassified_dev_pairs": 0
+ },
+ "G3": {
+  "identical_when_sealed_rows_scrambled": true,
+  "n_confirmatory_pairs": 2542,
+  "n_dev_pairs": 762,
+  "pass": true,
+  "sealed_pairs_have_no_class": true
+ },
+ "G4": {
+  "auc_vs_scipy": 0.0,
+  "dual_vs_primal": 3.3306690738754696e-16,
+  "integer_weights": 0.0,
+  "pass": true,
+  "repeat_identical": true,
+  "shuffle_stays_in_class": true,
+  "unit_weights": 0.0
+ },
+ "n_genes": {
+  "all": 13391,
+  "cams": 138,
+  "gpcrs": 991,
+  "homeobox": 72,
+  "innexins": 12,
+  "nhrs": 190,
+  "top5000": 5000
+ },
+ "record": {
+  "machine": "x86_64",
+  "numpy": "1.26.4",
+  "pandas": "2.2.3",
+  "python": "3.11.17",
+  "scipy": "1.13.1",
+  "system": "Linux",
+  "utc": "2026-11-29T03:29:17Z"
+ }
+}

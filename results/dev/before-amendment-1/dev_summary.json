@@ -1,0 +1,135 @@
+{
+ "all": {
+  "median_gamma_S": 0.3,
+  "median_gamma_V": 0.3,
+  "median_lambda_S": 0.001,
+  "median_lambda_V": 0.0031622776601683794,
+  "median_lambda_base_S": 0.001,
+  "median_lambda_base_V": 0.01,
+  "point": {
+   "D": -0.023665201103954092,
+   "auc_S_base": 0.9665858574057307,
+   "auc_S_gene": 0.9718725355609429,
+   "auc_V_base": 0.8237593544880639,
+   "auc_V_gene": 0.8527112337472302,
+   "delta_S": 0.005286678155212221,
+   "delta_V": 0.028951879259166313
+  },
+  "verdict": {
+   "H1": "not supported",
+   "H2": "not tested",
+   "H3": "not tested",
+   "intervals": {
+    "D": [
+     -0.04668779551168984,
+     -0.002617832271020581
+    ],
+    "delta_S": [
+     -0.0038181559421152475,
+     0.015113777372567474
+    ],
+    "delta_V": [
+     0.007310763820968062,
+     0.05066197911775055
+    ]
+   }
+  }
+ },
+ "auc_log_area_S_dev": 0.955647399012764,
+ "class_counts_dev": {
+  "D": 16,
+  "N": 469,
+  "S": 73,
+  "V": 204
+ },
+ "label": "development, tuning only, not results",
+ "n_pairs_dev": 762,
+ "n_types_dev": 36,
+ "primary_gene_set": "all",
+ "record": {
+  "machine": "x86_64",
+  "numpy": "1.26.4",
+  "pandas": "2.2.3",
+  "python": "3.11.17",
+  "scipy": "1.13.1",
+  "system": "Linux",
+  "utc": "2026-11-28T18:28:41Z"
+ },
+ "shuffled_expression": {
+  "median_gamma_S": 0.3,
+  "median_gamma_V": 0.3,
+  "median_lambda_S": 0.001,
+  "median_lambda_V": 0.0031622776601683794,
+  "median_lambda_base_S": 0.001,
+  "median_lambda_base_V": 0.0031622776601683794,
+  "point": {
+   "D": -0.015775416688859067,
+   "auc_S_base": 0.9662937757396968,
+   "auc_S_gene": 0.9723106580599936,
+   "auc_V_base": 0.8149692712906058,
+   "auc_V_gene": 0.8367615702997617,
+   "delta_S": 0.006016882320296846,
+   "delta_V": 0.021792299009155913
+  },
+  "verdict": {
+   "H1": "not supported",
+   "H2": "not tested",
+   "H3": "not tested",
+   "intervals": {
+    "D": [
+     -0.039590125884371295,
+     0.008697012916794242
+    ],
+    "delta_S": [
+     -0.00275253680795636,
+     0.01563093683875543
+    ],
+    "delta_V": [
+     -0.0063853284923434785,
+     0.04932259218465656
+    ]
+   }
+  }
+ },
+ "taylor_orientation": {
+  "chosen": "row_is_pre",
+  "row_is_post": 0.2644799485936268,
+  "row_is_pre": 0.9726027397260274
+ },
+ "top5000": {
+  "median_gamma_S": 0.3,
+  "median_gamma_V": 0.3,
+  "median_lambda_S": 0.001,
+  "median_lambda_V": 0.0031622776601683794,
+  "median_lambda_base_S": 0.001,
+  "median_lambda_base_V": 0.01,
+  "point": {
+   "D": -0.022829045746288634,
+   "auc_S_base": 0.9665858574057307,
+   "auc_S_gene": 0.9718725355609429,
+   "auc_V_base": 0.8237593544880639,
+   "auc_V_gene": 0.8518750783895648,
+   "delta_S": 0.005286678155212221,
+   "delta_V": 0.028115723901500855
+  },
+  "verdict": {
+   "H1": "not supported",
+   "H2": "not tested",
+   "H3": "not tested",
+   "intervals": {
+    "D": [
+     -0.0466775478807874,
+     5.9781312777135086e-05
+    ],
+    "delta_S": [
+     -0.0037355649284418445,
+     0.015886315583242834
+    ],
+    "delta_V": [
+     0.007225823907656076,
+     0.0523888834248446
+    ]
+   }
+  }
+ }
+}

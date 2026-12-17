@@ -1,0 +1,41 @@
+{
+ "label": "reproduction of the test on a second machine with the same code and data. Not a second test",
+ "test_machine": {
+  "machine": "arm64",
+  "numpy": "1.26.4",
+  "pandas": "2.2.3",
+  "python": "3.9.6",
+  "scipy": "1.13.1",
+  "system": "Darwin",
+  "utc": "2026-11-29T03:41:57Z"
+ },
+ "reproduction_machine": {
+  "machine": "x86_64",
+  "numpy": "1.26.4",
+  "pandas": "2.2.3",
+  "python": "3.11.17",
+  "scipy": "1.13.1",
+  "system": "Linux",
+  "utc": "2026-11-29T04:21:32Z"
+ },
+ "values_compared": 88,
+ "values_that_differ": 0,
+ "largest_abs_difference": 0.0,
+ "differences": [],
+ "max_abs_difference_in_scores": {
+  "S": 2.9802322387695312e-08,
+  "V": 0.0,
+  "true_S": 0.0,
+  "true_V": 0.0
+ },
+ "verdict_test": {
+  "H1": "supported",
+  "H2": "supported",
+  "H3": "not established"
+ },
+ "verdict_reproduction": {
+  "H1": "supported",
+  "H2": "supported",
+  "H3": "not established"
+ }
+}

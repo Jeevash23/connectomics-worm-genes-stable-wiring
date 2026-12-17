@@ -1,0 +1,228 @@
+{
+ "fetched_utc": "2026-11-28T18:17:57Z",
+ "sources": {
+  "witvliet-nature2021": {
+   "repo": "dwitvliet/nature2021",
+   "commit": "0646af9d25896ae660f97d462eab2d67282f5625",
+   "licence": "none stated in the repository",
+   "files": {
+    "README.md": {
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tables/connection_classifications.csv": {
+     "bytes": 92737,
+     "sha256": "da94863507a64da8d85d75a280ceff538d30f98a746390a7d0090607b0870f08"
+    },
+    "tables/_neurons.csv": {
+     "bytes": 2223,
+     "sha256": "2189e2ee262a1d1a81f1139fcc95c4b886681cfdd706dc5f77bd8cda2a49491d"
+    },
+    "tables/synapse_list.csv": {
+     "bytes": 1287223,
+     "sha256": "36c431f25e72cd82946239a2eb555c1ed4494a2036092105bd37eb161ecf9340"
+    },
+    "tables/contact_matrices.xlsx": {
+     "bytes": 1097274,
+     "sha256": "1237d99df4c3ed238cc9aa7b85070ab41dcd910153b08b9d445a3630cbf75de9"
+    },
+    "tables/synapse_count_matrices.xlsx": {
+     "bytes": 764283,
+     "sha256": "bd725d1f6121abeb8ec08d0b80edad94d9e0fea954a8704ee07c7f4be7cebfe6"
+    },
+    "src/classify_edges.py": {
+     "bytes": 6498,
+     "sha256": "775ae9ca2a60140b306da4824b15be94a525e3cef616af5e34f7b2c6792c809f"
+    },
+    "src/data/neuron_info.py": {
+     "bytes": 10382,
+     "sha256": "fc334175f8887d23e147a78af859e1cf92bad9f0f325de6c5145a47b935c8c2d"
+    },
+    "src/data/dataset_info.py": {
+     "bytes": 729,
+     "sha256": "16e37347277e394542edec4535826acbd404698e6438300239efdbcbb87d6e24"
+    },
+    "src/data/data_manager.py": {
+     "bytes": 33725,
+     "sha256": "271a1753b1c7307d2d1fdf84dd9eff6d095265182cdd114bec6e290681def9c2"
+    },
+    "data/physical_contact/Dataset1_adjacency.csv": {
+     "bytes": 124001,
+     "sha256": "2f6340e736c4c0d9efcaca1b25c3d43637dedb112facd14330fc34ab8e5b2142"
+    },
+    "data/physical_contact/Dataset2_adjacency.csv": {
+     "bytes": 124628,
+     "sha256": "54f86158c00ef11f08e912fff336993e5ac82aad42d09eb7d35542825e0d011f"
+    },
+    "data/physical_contact/Dataset3_adjacency.csv": {
+     "bytes": 129166,
+     "sha256": "3b22461562f6123585c2882bedc622cc52abe7a7fbc8b128c7dce7f62ce0a0d8"
+    },
+    "data/physical_contact/Dataset4_adjacency.csv": {
+     "bytes": 138551,
+     "sha256": "e1ea0f9450d2e48b5e692fa0e04e89cbb33f93b15edbc0e753f16fca7fa18184"
+    },
+    "data/physical_contact/Dataset5_adjacency.csv": {
+     "bytes": 150465,
+     "sha256": "a220fc9197d57c13fe652b7a5f36f49c78b654c968e5627989f4579e2abd4bcd"
+    },
+    "data/physical_contact/Dataset6_adjacency.csv": {
+     "bytes": 143330,
+     "sha256": "f211c2671b0bbb2d61f71694de28b8395b66b00bb8ccdfcfe0c89ff583d827f4"
+    },
+    "data/physical_contact/Dataset8_adjacency.csv": {
+     "bytes": 156885,
+     "sha256": "0980d0cc9ff7585cfb332a5bc10fb7cab537ded8fcca3e5d174554da827c2848"
+    },
+    "data/physical_contact/Dataset1_volumes.csv": {
+     "bytes": 3193,
+     "sha256": "2c4d7c21e97cb8753aebbf3c18a4ea1b2e60a22fd646986c7789caeb3770a63a"
+    },
+    "data/physical_contact/Dataset2_volumes.csv": {
+     "bytes": 3240,
+     "sha256": "456ad1b3c1733f963a15424802a8d0874e730c23174d2b58eb9d47b4f688aa74"
+    },
+    "data/physical_contact/Dataset3_volumes.csv": {
+     "bytes": 3298,
+     "sha256": "4c627f704a6c378d4cb10168e497a06998b0dc2c299e11393dd1b05f8b525bc1"
+    },
+    "data/physical_contact/Dataset4_volumes.csv": {
+     "bytes": 3410,
+     "sha256": "fd2055ebb113bb966e99e03dc4c003debf40be93c7f3c5a195c56a96a3055435"
+    },
+    "data/physical_contact/Dataset5_volumes.csv": {
+     "bytes": 3581,
+     "sha256": "175c9e1ce1d03b62b49ecb99372cc621957984cdd2de3b6a9cd3664c2d64e1b7"
+    },
+    "data/physical_contact/Dataset6_volumes.csv": {
+     "bytes": 3515,
+     "sha256": "ce18320180988a94404b4854f96cf92a140da1726d3d85116de8113ff01c0fa1"
+    },
+    "data/physical_contact/Dataset8_volumes.csv": {
+     "bytes": 3666,
+     "sha256": "dcabba158bce35b220ef94033f068d83f0b86002eb2ddc118b368783c79df85a"
+    },
+    "data/nemanode/witvliet_2020_1.json": {
+     "bytes": 218889,
+     "sha256": "50b3e052e55dbd4578f8faf8f171f9e586bda9f183702d53228cacd856c06d78"
+    },
+    "data/nemanode/witvliet_2020_2.json": {
+     "bytes": 297125,
+     "sha256": "dd0f45f0762eb921fdfbc2d4a6e35f9abaeb9aac636665fd57d655bc865922c3"
+    },
+    "data/nemanode/witvliet_2020_3.json": {
+     "bytes": 302339,
+     "sha256": "3ba7f6619c1693633ae05697b31912c0da3a40cd8b4e27bb2406a04a2fa0adfd"
+    },
+    "data/nemanode/witvliet_2020_4.json": {
+     "bytes": 403492,
+     "sha256": "4394d09c16318be6bcf503ef3d76a9f030e13ea691ca2e4af4c488901c727f7f"
+    },
+    "data/nemanode/witvliet_2020_5.json": {
+     "bytes": 574022,
+     "sha256": "54957f08f53b48c1cf6f11502b40b76d6dc2f8ce84edd1af012c9a7c54dfab69"
+    },
+    "data/nemanode/witvliet_2020_6.json": {
+     "bytes": 555840,
+     "sha256": "9068c14e4c40b689329d5eabfdb53fd46b374d4606ddb67a250bf7798e49dd4d"
+    },
+    "data/nemanode/witvliet_2020_7.json": {
+     "bytes": 854336,
+     "sha256": "350b247214763fe6b5a89b76a95cc018f7551c0446ad6501bd9c4774fb05fbae"
+    },
+    "data/nemanode/witvliet_2020_8.json": {
+     "bytes": 887526,
+     "sha256": "465aeb3c1f42d84273023cef8e5f5d8ebbcf63248550b2219db68fccb9787033"
+    }
+   }
+  },
+  "cengen-connectivity-analysis": {
+   "repo": "cengenproject/connectivity_analysis",
+   "commit": "558d83285ae912d9599bee13991556bf8e5c245a",
+   "licence": "MIT",
+   "files": {
+    "README.md": {
+     "bytes": 1700,
+     "sha256": "22ffb2ff289d26d3f18fcc39697da77a8fdc1d2f28b8e4c7abb5d018dc6b6bd9"
+    },
+    "LICENSE": {
+     "bytes": 1070,
+     "sha256": "09ff146a9e98455305ba93e55ce912963a28c962372fa7011039e02e433719b0"
+    },
+    "connectome_data/102820_nerve_ring_adjacency.csv": {
+     "bytes": 24112,
+     "sha256": "bc2127c15c48127de261e2eb2b902c73be27eafca28e50d3095ee3313ddaea60"
+    },
+    "connectome_data/102820_nerve_ring_adjacency_column_neurons.csv": {
+     "bytes": 438,
+     "sha256": "e0ec26c7f0f6b48569ea354f26408acaf9e0adb64456001ef4bbe94ec094edbd"
+    },
+    "connectome_data/102820_nerve_ring_adjacency_row_neurons.csv": {
+     "bytes": 438,
+     "sha256": "e0ec26c7f0f6b48569ea354f26408acaf9e0adb64456001ef4bbe94ec094edbd"
+    },
+    "connectome_data/102820_nerve_ring_connectome.csv": {
+     "bytes": 16521,
+     "sha256": "6226a0ee41e34e299345af6a3f30fe7962ee818e21294e3b9534ecf9c1492a6a"
+    },
+    "connectome_data/102820_nerve_ring_connectome_column_neurons.csv": {
+     "bytes": 438,
+     "sha256": "e0ec26c7f0f6b48569ea354f26408acaf9e0adb64456001ef4bbe94ec094edbd"
+    },
+    "connectome_data/102820_nerve_ring_connectome_row_neurons.csv": {
+     "bytes": 438,
+     "sha256": "e0ec26c7f0f6b48569ea354f26408acaf9e0adb64456001ef4bbe94ec094edbd"
+    },
+    "gene_expr_data/031720_unthresholded_TPM_aggregate_expression.csv": {
+     "bytes": 12150095,
+     "sha256": "8eb5d6d20b86ea61187a393887f4cc59ddc3d5a170a1d7d6d4a01034676002b8"
+    },
+    "gene_expr_data/070120_Conn_matching_no_over_expression_averaged_neuron.csv": {
+     "bytes": 14992836,
+     "sha256": "e6e16ed3a1d1468ede73d1d27a45a330c709fe981543bc59338b50915310f551"
+    },
+    "gene_expr_data/Number_of_neurons_per_single_cell_class.csv": {
+     "bytes": 916,
+     "sha256": "a44d485aa9f7032e606743bd7c5385a60b4ac2df30ae5cf64734b213673981d2"
+    },
+    "gene_sets/cams.mat": {
+     "bytes": 945,
+     "sha256": "610768eed8c5af1beaabe8849ce826be970d1576120ea028e4b9607ad7c7aaad"
+    },
+    "gene_sets/cehs.mat": {
+     "bytes": 372,
+     "sha256": "7032f1609f24192e1215314c700e9e6ab2155e4b002293711595b9db7154b258"
+    },
+    "gene_sets/gpcrs.mat": {
+     "bytes": 5877,
+     "sha256": "030e25ae237aa0cc8b95d944ac1a96f6fcab490f0911e7fe7d6e8e5bcc95d31e"
+    },
+    "gene_sets/homeobox.mat": {
+     "bytes": 610,
+     "sha256": "fd36709851d6ac4a5dc1d5a6f537950f9ae95323366c1eabae40c9c9892fe103"
+    },
+    "gene_sets/innexins.mat": {
+     "bytes": 268,
+     "sha256": "d4891cc39cb3d1bde6a7419e3de0580240cb9c0513ed121de0505b672572e6c7"
+    },
+    "gene_sets/nhrs.mat": {
+     "bytes": 969,
+     "sha256": "0ecf6876c36e1db241e0a0ef15ad22a30d475a4c0adcc94e349447c51ff96c4b"
+    },
+    "nerve_ring_analysis.m": {
+     "bytes": 7093,
+     "sha256": "328645e775c37585d272b8de9de457814c7be514ffbd8774fffe4a9ca388b245"
+    },
+    "solvers/expression_test_neuron_partners_vs_adjacent.m": {
+     "bytes": 8217,
+     "sha256": "dcc1cc3f51c7e80acf24d3753a5b07d8517030748e28d487deea1bbe86e4cb94"
+    },
+    "solvers/expression_test_neuron_vs_neuron.m": {
+     "bytes": 8313,
+     "sha256": "53023d68d80ed4294e41eda3f2839e023551c066ea963650d3d2de4203b78421"
+    }
+   }
+  }
+ },
+ "total_bytes": 35601238
+}

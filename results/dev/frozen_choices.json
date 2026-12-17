@@ -1,0 +1,8 @@
+{
+ "baseline_lambda": {
+  "S": 0.0001,
+  "V": 0.001
+ },
+ "primary_gene_set": "all",
+ "taylor_orientation": "row_is_pre"
+}

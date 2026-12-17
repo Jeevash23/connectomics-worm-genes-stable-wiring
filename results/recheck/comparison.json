@@ -1,0 +1,205 @@
+{
+ "label": "the test's point statistics against an independent recomputation from the saved scores",
+ "n_compared": 22,
+ "largest_abs_difference": 0.0,
+ "all_within_1e-9": true,
+ "rows": [
+  {
+   "quantity": "auc_true_S",
+   "test_output": 0.9759502564462867,
+   "recheck": 0.9759502564462867,
+   "abs_difference": 0.0
+  },
+  {
+   "quantity": "auc_ref_S",
+   "test_output": 0.9689425103632403,
+   "recheck": 0.9689425103632403,
+   "abs_difference": 0.0
+  },
+  {
+   "quantity": "gain_S",
+   "test_output": 0.00700774608304644,
+   "recheck": 0.00700774608304644,
+   "abs_difference": 0.0
+  },
+  {
+   "quantity": "rg_S",
+   "test_output": 0.2256378788178701,
+   "recheck": 0.2256378788178701,
+   "abs_difference": 0.0
+  },
+  {
+   "quantity": "p_S",
+   "test_output": 0.004975124378109453,
+   "recheck": 0.004975124378109453,
+   "abs_difference": 0.0
+  },
+  {
+   "quantity": "two_test_types_rg_S",
+   "test_output": 0.1098973347494042,
+   "recheck": 0.1098973347494042,
+   "abs_difference": 0.0
+  },
+  {
+   "quantity": "two_test_types_p_S",
+   "test_output": 0.014925373134328358,
+   "recheck": 0.014925373134328358,
+   "abs_difference": 0.0
+  },
+  {
+   "quantity": "auc_true_V",
+   "test_output": 0.8229899924471299,
+   "recheck": 0.8229899924471299,
+   "abs_difference": 0.0
+  },
+  {
+   "quantity": "auc_ref_V",
+   "test_output": 0.8201932779456194,
+   "recheck": 0.8201932779456194,
+   "abs_difference": 0.0
+  },
+  {
+   "quantity": "gain_V",
+   "test_output": 0.0027967145015105332,
+   "recheck": 0.0027967145015105332,
+   "abs_difference": 0.0
+  },
+  {
+   "quantity": "rg_V",
+   "test_output": 0.015554004152662861,
+   "recheck": 0.015554004152662861,
+   "abs_difference": 0.0
+  },
+  {
+   "quantity": "p_V",
+   "test_output": 0.004975124378109453,
+   "recheck": 0.004975124378109453,
+   "abs_difference": 0.0
+  },
+  {
+   "quantity": "two_test_types_rg_V",
+   "test_output": 0.01857837690820078,
+   "recheck": 0.01857837690820078,
+   "abs_difference": 0.0
+  },
+  {
+   "quantity": "two_test_types_p_V",
+   "test_output": 0.009950248756218905,
+   "recheck": 0.009950248756218905,
+   "abs_difference": 0.0
+  },
+  {
+   "quantity": "D",
+   "test_output": 0.21008387466520723,
+   "recheck": 0.21008387466520723,
+   "abs_difference": 0.0
+  },
+  {
+   "quantity": "two_test_types_D",
+   "test_output": 0.09131895784120342,
+   "recheck": 0.09131895784120342,
+   "abs_difference": 0.0
+  },
+  {
+   "quantity": "n_confirmatory",
+   "test_output": 2542,
+   "recheck": 2542,
+   "abs_difference": 0
+  },
+  {
+   "quantity": "two_test_types_n_pairs",
+   "test_output": 878,
+   "recheck": 878,
+   "abs_difference": 0
+  },
+  {
+   "quantity": "count_S",
+   "test_output": 172,
+   "recheck": 172,
+   "abs_difference": 0
+  },
+  {
+   "quantity": "count_V",
+   "test_output": 640,
+   "recheck": 640,
+   "abs_difference": 0
+  },
+  {
+   "quantity": "count_N",
+   "test_output": 1655,
+   "recheck": 1655,
+   "abs_difference": 0
+  },
+  {
+   "quantity": "count_D",
+   "test_output": 75,
+   "recheck": 75,
+   "abs_difference": 0
+  }
+ ],
+ "intervals_note": "the two bootstraps use different random numbers, so their limits differ a little",
+ "intervals": {
+  "gain_S": {
+   "test_output": [
+    0.0019630723871112477,
+    0.0145652196419384
+   ],
+   "recheck": [
+    0.0018805326514784782,
+    0.015084469626082363
+   ]
+  },
+  "rg_S": {
+   "test_output": [
+    0.10234622740455179,
+    0.32743031212443846
+   ],
+   "recheck": [
+    0.1003176444398104,
+    0.329121733322484
+   ]
+  },
+  "gain_V": {
+   "test_output": [
+    0.0009754355263138115,
+    0.004832070208305677
+   ],
+   "recheck": [
+    0.0008966003043084702,
+    0.004736754492288499
+   ]
+  },
+  "rg_V": {
+   "test_output": [
+    0.0052941468445140225,
+    0.026513946716536205
+   ],
+   "recheck": [
+    0.004951549865895855,
+    0.026185988023459596
+   ]
+  },
+  "D": {
+   "test_output": [
+    0.08896486796342082,
+    0.3122911601353786
+   ],
+   "recheck": [
+    0.0854702891655433,
+    0.3136593216176302
+   ]
+  }
+ },
+ "intervals_agree_on_sign_of_lower_limit": true,
+ "largest_abs_difference_in_a_limit": 0.0034945787978775122,
+ "s_contrast": {
+  "max_shuffle_auc": 0.9707545844164969,
+  "sd_shuffle_auc": 0.0006098913183810827,
+  "shuffles_at_least_true": 0
+ },
+ "v_contrast": {
+  "max_shuffle_auc": 0.8227785120845922,
+  "sd_shuffle_auc": 0.0010464664157477167,
+  "shuffles_at_least_true": 0
+ }
+}

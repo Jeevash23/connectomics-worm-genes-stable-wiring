@@ -1,0 +1,75 @@
+type	cell_class	n_cells	cells	group	split
+ADA	inter	2	ADAL ADAR	ADA	test
+ADE	modulatory	2	ADEL ADER	ADE	dev
+ADF	sensory	2	ADFL ADFR	ADF	test
+ADL	sensory	2	ADLL ADLR	ADL	test
+AFD	sensory	2	AFDL AFDR	AFD	dev
+AIA	inter	2	AIAL AIAR	AIA	dev
+AIB	inter	2	AIBL AIBR	AIB	dev
+AIM	modulatory	2	AIML AIMR	AIM	test
+AIN	inter	2	AINL AINR	AIN	dev
+AIY	inter	2	AIYL AIYR	AIY	test
+AIZ	inter	2	AIZL AIZR	AIZ	dev
+ALA	modulatory	1	ALA	ALA	test
+ALM	sensory	2	ALML ALMR	ALM	dev
+ASEL	sensory	1	ASEL	ASEL	dev
+ASER	sensory	1	ASER	ASEL	dev
+ASG	sensory	2	ASGL ASGR	ASG	test
+ASH	sensory	2	ASHL ASHR	ASH	test
+ASI	sensory	2	ASIL ASIR	ASI	dev
+ASJ	sensory	2	ASJL ASJR	ASJ	dev
+ASK	sensory	2	ASKL ASKR	ASK	test
+AUA	sensory	2	AUAL AUAR	AUA	dev
+AVA	inter	2	AVAL AVAR	AVA	test
+AVB	inter	2	AVBL AVBR	AVB	test
+AVD	inter	2	AVDL AVDR	AVD	dev
+AVE	inter	2	AVEL AVER	AVE	test
+AVH	modulatory	2	AVHL AVHR	AVH	test
+AVJ	inter	2	AVJL AVJR	AVJ	dev
+AVK	modulatory	2	AVKL AVKR	AVK	test
+AVL	modulatory	1	AVL	AVL	dev
+AWA	sensory	2	AWAL AWAR	AWA	dev
+AWB	sensory	2	AWBL AWBR	AWB	dev
+AWC	sensory	2	AWCL AWCR	AWC	test
+BAG	sensory	2	BAGL BAGR	BAG	test
+BDU	inter	2	BDUL BDUR	BDU	dev
+CEP	modulatory	4	CEPDL CEPDR CEPVL CEPVR	CEP	dev
+DVA	sensory	1	DVA	DVA	dev
+DVC	modulatory	1	DVC	DVC	test
+FLP	sensory	2	FLPL FLPR	FLP	test
+IL1	motor	6	IL1DL IL1DR IL1L IL1R IL1VL IL1VR	IL1	test
+IL2_DV	sensory	4	IL2DL IL2DR IL2VL IL2VR	IL2_DV	test
+IL2_LR	sensory	2	IL2L IL2R	IL2_DV	test
+OLL	sensory	2	OLLL OLLR	OLL	test
+OLQ	sensory	4	OLQDL OLQDR OLQVL OLQVR	OLQ	dev
+PVC	inter	2	PVCL PVCR	PVC	test
+PVP	inter	2	PVPL PVPR	PVP	test
+PVQ	modulatory	2	PVQL PVQR	PVQ	dev
+PVR	inter	1	PVR	PVR	test
+PVT	inter	1	PVT	PVT	dev
+RIA	inter	2	RIAL RIAR	RIA	dev
+RIB	inter	2	RIBL RIBR	RIB	dev
+RIC	modulatory	2	RICL RICR	RIC	test
+RID	modulatory	1	RID	RID	test
+RIF	inter	2	RIFL RIFR	RIF	dev
+RIG	inter	2	RIGL RIGR	RIG	test
+RIH	inter	1	RIH	RIH	test
+RIM	inter	2	RIML RIMR	RIM	test
+RIP	inter	2	RIPL RIPR	RIP	test
+RIR	inter	1	RIR	RIR	dev
+RIS	modulatory	1	RIS	RIS	dev
+RIV	motor	2	RIVL RIVR	RIV	dev
+RMD_DV	motor	4	RMDDL RMDDR RMDVL RMDVR	RMD_DV	dev
+RMD_LR	motor	2	RMDL RMDR	RMD_DV	dev
+RME_DV	motor	2	RMED RMEV	RME_DV	test
+RME_LR	motor	2	RMEL RMER	RME_DV	test
+RMG	modulatory	2	RMGL RMGR	RMG	dev
+SAA	sensory	4	SAADL SAADR SAAVL SAAVR	SAA	dev
+SIA	motor	4	SIADL SIADR SIAVL SIAVR	SIA	test
+SIB	motor	4	SIBDL SIBDR SIBVL SIBVR	SIB	test
+SMB	motor	4	SMBDL SMBDR SMBVL SMBVR	SMB	dev
+SMD	motor	4	SMDDL SMDDR SMDVL SMDVR	SMD	dev
+URA	motor	4	URADL URADR URAVL URAVR	URA	test
+URB	sensory	2	URBL URBR	URB	dev
+URX	sensory	2	URXL URXR	URX	test
+URY	sensory	4	URYDL URYDR URYVL URYVR	URY	test

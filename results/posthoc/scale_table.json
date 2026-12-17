@@ -1,0 +1,53 @@
+{
+ "label": "POST HOC collection of saved numbers. Nothing is fitted here",
+ "rows": {
+  "primary_relative": {
+   "kind": "prospective, the planned measure",
+   "stable": 0.2256378788178701,
+   "variable": 0.015554004152662861,
+   "larger": "stable"
+  },
+  "primary_plain": {
+   "kind": "prospective, reported beside it",
+   "stable": 0.00700774608304644,
+   "variable": 0.0027967145015105332,
+   "larger": "stable"
+  },
+  "two_test_types_relative": {
+   "kind": "prospective, reported beside it",
+   "stable": 0.1098973347494042,
+   "variable": 0.01857837690820078,
+   "larger": "stable"
+  },
+  "two_test_types_plain": {
+   "kind": "prospective, reported beside it",
+   "stable": 0.0020778351501242742,
+   "variable": 0.003550072574696528,
+   "larger": "variable"
+  },
+  "without_matching_relative": {
+   "kind": "secondary",
+   "stable": 0.22558751166539298,
+   "variable": 0.0723212767032149,
+   "larger": "stable"
+  },
+  "without_matching_plain": {
+   "kind": "secondary",
+   "stable": 0.007005726129417522,
+   "variable": 0.012287584969788545,
+   "larger": "variable"
+  },
+  "stage_a_plain": {
+   "kind": "the design as first frozen",
+   "stable": 0.012875008782406994,
+   "variable": 0.027053436555891208,
+   "larger": "variable"
+  }
+ },
+ "n_rows": 7,
+ "n_stable_larger": 4,
+ "n_relative_rows": 3,
+ "n_relative_rows_stable_larger": 3,
+ "n_plain_rows": 4,
+ "n_plain_rows_stable_larger": 1
+}

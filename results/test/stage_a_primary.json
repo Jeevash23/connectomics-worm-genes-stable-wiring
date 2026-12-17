@@ -1,0 +1,40 @@
+{
+ "intervals": {
+  "D": [
+   -0.027727628910306494,
+   -0.00012203441194690538
+  ],
+  "delta_S": [
+   0.004927172074317513,
+   0.023768789768710198
+  ],
+  "delta_V": [
+   0.013715424010535798,
+   0.041478141709322465
+  ]
+ },
+ "label": "the Stage A design, kept for the record. The verdicts of the study follow the amendments",
+ "point": {
+  "D": -0.014178427773484215,
+  "auc_S_base": 0.9600927422187874,
+  "auc_S_gene": 0.9729677510011944,
+  "auc_V_base": 0.7908185422960725,
+  "auc_V_gene": 0.8178719788519637,
+  "delta_S": 0.012875008782406994,
+  "delta_V": 0.027053436555891208
+ },
+ "record": {
+  "machine": "arm64",
+  "numpy": "1.26.4",
+  "pandas": "2.2.3",
+  "python": "3.9.6",
+  "scipy": "1.13.1",
+  "system": "Darwin",
+  "utc": "2026-11-29T04:46:44Z"
+ },
+ "verdict": {
+  "H1": "supported",
+  "H2": "contradicted",
+  "H3": "not established"
+ }
+}

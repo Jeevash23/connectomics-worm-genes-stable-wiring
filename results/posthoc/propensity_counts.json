@@ -1,0 +1,73 @@
+{
+ "label": "POST HOC. Number of animals with the synapse, pairs of class S, V or N",
+ "real": {
+  "n_pairs": 3213,
+  "counts_0_to_8": [
+   2124,
+   346,
+   179,
+   130,
+   78,
+   55,
+   54,
+   51,
+   196
+  ],
+  "share_of_wired_pairs_in_1_to_3_animals": 0.6014692378328742,
+  "share_of_wired_pairs_in_4_to_6_animals": 0.1717171717171717,
+  "share_of_wired_pairs_in_7_or_8_animals": 0.22681359044995408
+ },
+ "simulated": {
+  "one_propensity_0.75": {
+   "n_sets": 20,
+   "mean_counts_0_to_8": [
+    2128.2,
+    280.4,
+    158.0,
+    112.3,
+    101.0,
+    95.7,
+    93.5,
+    103.1,
+    140.8
+   ],
+   "share_of_wired_pairs_in_1_to_3_animals": 0.507673871963866,
+   "share_of_wired_pairs_in_4_to_6_animals": 0.2675485090104623,
+   "share_of_wired_pairs_in_7_or_8_animals": 0.22477761902567175
+  },
+  "one_propensity_0.90": {
+   "n_sets": 10,
+   "mean_counts_0_to_8": [
+    2131.4,
+    269.5,
+    158.8,
+    117.9,
+    100.0,
+    93.5,
+    91.9,
+    105.2,
+    144.8
+   ],
+   "share_of_wired_pairs_in_1_to_3_animals": 0.504992603550296,
+   "share_of_wired_pairs_in_4_to_6_animals": 0.26386834319526625,
+   "share_of_wired_pairs_in_7_or_8_animals": 0.2311390532544379
+  },
+  "one_propensity_no_genes": {
+   "n_sets": 10,
+   "mean_counts_0_to_8": [
+    2128.3,
+    287.5,
+    160.6,
+    116.5,
+    95.8,
+    91.7,
+    89.8,
+    103.6,
+    139.2
+   ],
+   "share_of_wired_pairs_in_1_to_3_animals": 0.5205125841246427,
+   "share_of_wired_pairs_in_4_to_6_animals": 0.25564672259610954,
+   "share_of_wired_pairs_in_7_or_8_animals": 0.2238406932792477
+  }
+ }
+}
