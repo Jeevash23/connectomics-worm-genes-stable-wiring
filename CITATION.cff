@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this code or these results, please cite this repository."
+message: "If you use this code or these results, please cite the report (https://richardjeevash.com/research-worm-genes-stable-wiring.html) and this repository."
 title: "Gene expression and the stable and variable wiring of the C. elegans nerve ring: a checked report with code, frozen records and results"
 abstract: "A prospective study of whether gene expression helps to predict which touching neuron types of the C. elegans nerve ring form synapses, on neuron types held back from the model, and whether it helps more for connections that are stable across animals than for those that vary. Expression helped for both. The planned contrast favoured stable connections, but it cannot tell one shared rule from a separate rule for stable wiring."
 type: software
@@ -12,6 +12,14 @@ version: 1.0.0
 date-released: 2026-12-17
 license: MIT
 repository-code: "https://github.com/Jeevash23/connectomics-worm-genes-stable-wiring"
+doi: 10.5281/zenodo.25366085
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25366085"
+    description: "Zenodo archive of release v1.0"
+  - type: url
+    value: "https://richardjeevash.com/research-worm-genes-stable-wiring.html"
+    description: "The report"
 keywords:
   - connectomics
   - Caenorhabditis elegans
