@@ -2,7 +2,7 @@
 
 A checked report with code, frozen records and results, by Richard Jeevash (independent researcher, jeevash@richardjeevash.com).
 
-This is not a paper. The result is modest, and the study's main contrast cannot tell two explanations apart. So the work is released as a report that anyone can check, with every file the test read and every output it wrote. The full report is `REPORT.md`. `report.pdf` is the same report set as a paper, with neutral wording in place of the study's working words and no number changed. It is also at https://richardjeevash.com/research-worm-genes-stable-wiring.html. Release v1.0 is archived at Zenodo as doi:10.5281/zenodo.25366085.
+This is not a paper. The result is modest, and the study's main contrast cannot tell two explanations apart. So the work is released as a report that anyone can check, with every file the test read and every output it wrote. The full report is `REPORT.md`. `report.pdf` is the same report set as a paper, with neutral wording in place of the study's working words. Since release v1.1 it also states the hypotheses in words, describes the method in full, cites earlier studies and corrects some wording (`HISTORY.md`). No result differs between the two. It is also at https://richardjeevash.com/research-worm-genes-stable-wiring.html. Release v1.1 is archived at Zenodo as doi:10.5281/zenodo.25538092, and release v1.0 as doi:10.5281/zenodo.25366085.
 
 ## The question
 
@@ -153,4 +153,4 @@ How they were used in this study is set out above under "How the study was run".
 
 ## Citation
 
-Please cite the report (https://richardjeevash.com/research-worm-genes-stable-wiring.html) and this repository or its Zenodo archive (doi:10.5281/zenodo.25366085). `CITATION.cff` has the details.
+Please cite the report (https://richardjeevash.com/research-worm-genes-stable-wiring.html) and this repository or its Zenodo archive (doi:10.5281/zenodo.25538092). `CITATION.cff` has the details.

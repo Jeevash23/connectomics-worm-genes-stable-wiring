@@ -23,3 +23,11 @@ A short dated record of the freezes, the test and the checks, written for this r
 - **Review of the report.** Twelve findings, all answered (`REVIEW-of-report.md`). The report was corrected.
 - **Exploratory look, from about 12:00.** Contact, chance and age on single cells, with the questions written into the script before it ran (`code/explore_laws.py`, then `code/explore_laws_checks.py`). Not a test.
 - **A limit added to the report.** The authors' classes are partly defined by connection strength. This was noticed when their script was read again after the test.
+
+## 22 December 2026
+
+- **`report.pdf` corrected, release v1.1.** Corrections of wording and missing method details after a fresh reading. No result, test or verdict changed, and `REPORT.md` is unchanged. The main ones follow.
+  - The PDF of 18 December had said that no model saw any pair with a pair's held-back type. Each score comes from a model that had seen no pair of at least one of the two types. `REPORT.md` was right.
+  - The three hypotheses are stated in words, and the summary names two findings that weaken the main contrast.
+  - Without contact areas the gains are larger in plain AUC only, not on the relative scale.
+  - The model, the folds, the matching, the settings and the three amendments are described, and four earlier studies are cited.

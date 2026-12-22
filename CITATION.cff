@@ -8,15 +8,15 @@ authors:
     given-names: Richard
     affiliation: "Independent researcher"
     email: jeevash@richardjeevash.com
-version: 1.0.0
-date-released: 2026-12-17
+version: 1.1.0
+date-released: 2026-12-22
 license: MIT
 repository-code: "https://github.com/Jeevash23/connectomics-worm-genes-stable-wiring"
-doi: 10.5281/zenodo.25366085
+doi: 10.5281/zenodo.25538092
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.25366085"
-    description: "Zenodo archive of release v1.0"
+    value: "10.5281/zenodo.25538092"
+    description: "Zenodo archive of release v1.1"
   - type: url
     value: "https://richardjeevash.com/research-worm-genes-stable-wiring.html"
     description: "The report"
